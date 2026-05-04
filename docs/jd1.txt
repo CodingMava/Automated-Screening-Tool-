@@ -1,0 +1,23 @@
+Job Title: Python Developer
+
+We are looking for a Python Developer with strong knowledge in data analysis and machine learning.
+
+Required Skills:
+- Python
+- Pandas
+- NumPy
+- Machine Learning
+- Scikit-learn
+- SQL
+- Data Analysis
+
+Responsibilities:
+- Develop Python applications
+- Work on data analysis and preprocessing
+- Build machine learning models
+- Write clean and efficient code
+
+Preferred:
+- Experience with APIs
+- Knowledge of Git
+- Basic understanding of cloud platforms
